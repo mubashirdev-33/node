@@ -1,5 +1,5 @@
 import User from "../models/userSchema.js"
-import { errRes,successRes } from "../utils/responce.js"
+import { errRes,successRes } from "../utils/response.js"
 const signupController = async (req,res) => {
     try {
         let body =req.body

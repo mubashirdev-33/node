@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { errRes } from "../utils/responce.js";
+import { errRes } from "../utils/response.js";
 const connectToDB = async () => {
   try {
     await mongoose.connect(process.env.MONGO_URI);
